@@ -1,0 +1,45 @@
+body {
+    background-color: rgb(218, 255, 198);
+}
+
+header {
+    background-color: rgb(255, 255, 178);
+    padding: 10px;
+    margin: 20px;
+    color: rgb(91, 63, 63);
+    border-radius: 20px;
+    text-align: center;
+    border-style: groove;
+}
+
+main {
+    background-color: rgb(240, 255, 175);
+    margin: 20px;
+    border-radius: 10px;
+    border-style: groove;
+    padding: 15px;
+
+}
+
+footer {
+    background-color: rgb(243, 255, 166);
+    margin: 20px;
+    text-align: center;
+}
+
+.main-div {
+    color: rgb(91, 63, 63);
+    text-align: left;
+}
+
+.main-div2 {
+    color: rgb(91, 63, 63);
+    text-align: right;
+    ;
+
+}
+
+.footer {
+    color: rgb(91, 63, 63);
+    border-style: groove;
+}
